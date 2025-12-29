@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/aijamal/Backend_Abu/practicts_projects/fast_api/Projects_fast_api/fast_api_1/venv"
+set -gx VIRTUAL_ENV "/Users/aijamal/Backend_Abu/practicts_projects/fast_api/Projects_fast_api/fast_api_12_CORS_frontend/venv"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH
